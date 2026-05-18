@@ -1,20 +1,11 @@
 import React from 'react'
-import Working from './Components/Basic/Working'
-import UseStateHookWithBasic from './Components/Basic/UseStateHook/UseStateHookWithBasic'
-import UseStateHookWithArray from './Components/Basic/UseStateHook/UseStateHookWithArray'
-import UseStateHookObjec from './Components/Basic/UseStateHook/UseStateHookObjec'
-import UseStateHookinArrayofObject from './Components/Basic/UseStateHook/UseStateHookinArrayofObject'
-import UseStateonFunction from './Components/Basic/UseStateHook/UseStateonFunction'
+import ProfileUpdate from './Components/Basic/Assignments/ProfileUpdate'
+import ShoppingCart from './Components/Basic/Assignments/ShoppingCart'
 
 const App = () => {
   return (
     <div>
-      <Working></Working>
-      <UseStateHookWithBasic></UseStateHookWithBasic>
-      <UseStateHookWithArray></UseStateHookWithArray>
-      <UseStateHookObjec></UseStateHookObjec>
-      <UseStateHookinArrayofObject></UseStateHookinArrayofObject>
-      <UseStateonFunction></UseStateonFunction>
+      <ShoppingCart></ShoppingCart>
     </div>
   )
 }
